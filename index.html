@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Abhinav Tiwary | Computer Science Student & Tech Enthusiast</title>
+    <meta name="description" content="Personal portfolio of Abhinav Tiwary, a Computer Science Engineering student at IEM Kolkata. Exploring Software Development, AI, Machine Learning, and Data Science.">
+    <meta name="keywords" content="Abhinav Tiwary, IEM Kolkata, Computer Science Student, Web Developer, Machine Learning, AI, Portfolio">
+    <meta name="author" content="Abhinav Tiwary">
+    
+    <!-- Fonts (Outfit & Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Background Decorative Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-accent">A</span>T.
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" id="link-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About & Edu</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#extracurriculars" class="nav-link" id="link-extra">Activities</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Backdrop Overlay for Mobile -->
+    <div class="nav-backdrop" id="nav-backdrop"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-greeting" id="hero-greet">Hello World, I'm</span>
+                    <h1 class="hero-title" id="main-heading">Abhinav Tiwary</h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typing-text" id="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-description">
+                        Computer Science Engineering student specializing in software engineering, training predictive machine learning models, and exploring artificial intelligence and data structures.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+                            Explore Projects <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">
+                            Get in Touch <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/Abhinavti12" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abhinav-tiwary-7ab688338" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:abhinavtiwary2007@gmail.com" aria-label="Email" class="social-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-wrapper">
+                        <!-- Background Glow Image -->
+                        <img src="assets/hero_bg.png" alt="Tech Graphic" class="hero-bg-graphic">
+                        <!-- Custom designed canvas/interactive graphic -->
+                        <div class="tech-card glass" id="hero-card">
+                            <div class="card-header">
+                                <div class="dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="card-title">abhinav.py</span>
+                            </div>
+                            <div class="card-body code-editor">
+                                <span class="code-line"><span class="keyword">class</span> <span class="class-name">TechEnthusiast</span>:</span>
+                                <span class="code-line indent-1"><span class="keyword">def</span> <span class="function-name">__init__</span>(<span class="variable">self</span>):</span>
+                                <span class="code-line indent-2"><span class="variable">self</span>.<span class="property">name</span> = <span class="string">"Abhinav Tiwary"</span></span>
+                                <span class="code-line indent-2"><span class="variable">self</span>.<span class="property">role</span> = <span class="string">"CSE B.Tech Student"</span></span>
+                                <span class="code-line indent-2"><span class="variable">self</span>.<span class="property">interests</span> = [</span>
+                                <span class="code-line indent-3"><span class="string">"Web Dev"</span>, <span class="string">"AI/ML"</span>, <span class="string">"Data Science"</span></span>
+                                <span class="code-line indent-2">]</span>
+                                <span class="code-line indent-1"><span class="keyword">def</span> <span class="function-name">get_current_status</span>(<span class="variable">self</span>):</span>
+                                <span class="code-line indent-2"><span class="keyword">return</span> <span class="string">"Studying at IEM Kolkata (2024-28)"</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me">
+                <i class="fa-solid fa-chevron-down animate-bounce"></i>
+            </a>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Discovery</span>
+                    <h2 class="section-title">About Me & Education</h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <h3>My Journey</h3>
+                        <p class="about-para">
+                            I am a 3rd-year Computer Science Engineering student based in Kolkata. My fascination with technology lies at the intersection of software development, artificial intelligence, and machine learning. I enjoy translating complex algorithmic logic into elegant code and training predictive models using Python.
+                        </p>
+                        <p class="about-para">
+                            Currently pursuing my B.Tech at the <strong>Institute of Engineering and Management (IEM), Kolkata</strong>, I focus on building a robust foundation in Data Structures, Object-Oriented Programming, and Supervised Learning fundamentals. I am always open to exploring modern cloud infrastructures (like AWS and Google Cloud) and modern backend systems.
+                        </p>
+
+                        <!-- Areas of Interest -->
+                        <h4 class="interests-heading">Areas of Interest</h4>
+                        <div class="interests-tags">
+                            <span class="interest-tag"><i class="fa-solid fa-brain"></i> Artificial Intelligence</span>
+                            <span class="interest-tag"><i class="fa-solid fa-chart-line"></i> Machine Learning</span>
+                            <span class="interest-tag"><i class="fa-solid fa-database"></i> Data Science</span>
+                            <span class="interest-tag"><i class="fa-solid fa-magnifying-glass-chart"></i> Data Analysis</span>
+                            <span class="interest-tag"><i class="fa-solid fa-code"></i> Software Development</span>
+                        </div>
+                    </div>
+
+                    <div class="education-content">
+                        <h3>Academic Timeline</h3>
+                        <div class="timeline" id="edu-timeline">
+                            <!-- IEM Kolkata -->
+                            <div class="timeline-item glass">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2024 - 2028</div>
+                                <h4 class="timeline-title">B.Tech in Computer Science Engineering</h4>
+                                <p class="timeline-subtitle">Institute of Engineering and Management, Kolkata</p>
+                                <p class="timeline-desc">Focusing on core CS subjects, software paradigms, systems architecture, and laboratory projects.</p>
+                            </div>
+                            
+                            <!-- DAV Public School -->
+                            <div class="timeline-item glass">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Completed in 2024</div>
+                                <h4 class="timeline-title">Higher Secondary Education (Class XII)</h4>
+                                <p class="timeline-subtitle">DAV Public School, Gua, Jharkhand</p>
+                                <div class="grade-badge">Score: 81%</div>
+                            </div>
+
+                            <!-- Vikash Residential School -->
+                            <div class="timeline-item glass">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Completed in 2022</div>
+                                <h4 class="timeline-title">Secondary Education (Class X)</h4>
+                                <p class="timeline-subtitle">Vikash Residential School, Bhubaneswar, Odisha</p>
+                                <div class="grade-badge">Score: 84%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">02. Capabilities</span>
+                    <h2 class="section-title">Technical Skillset</h2>
+                    <div class="title-bar mx-auto"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category-card glass">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Programming Languages</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info"><span>Python</span><span>Advanced</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Java</span><span>Intermediate</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>C Language</span><span>Intermediate</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Libs / ML -->
+                    <div class="skill-category-card glass">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <h3>AI / ML & Libraries</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info"><span>Pandas</span><span>Intermediate</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>NumPy</span><span>Intermediate</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Scikit-learn (Basics)</span><span>Basic</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 60%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Supervised Learning Basics</span><span>Intermediate</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 65%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Concepts & Cloud -->
+                    <div class="skill-category-card glass">
+                        <div class="category-icon">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3>Core & Platforms</h3>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-info"><span>Data Structures (DSA)</span><span>Intermediate</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 75%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Object-Oriented Programming (OOP)</span><span>Advanced</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Amazon Web Services (AWS)</span><span>Basic</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 50%"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-info"><span>Google Cloud Platform (GCP)</span><span>Basic</span></div>
+                                <div class="progress-bar"><div class="progress" style="width: 50%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. Showcase</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="development">Development</button>
+                    <button class="filter-btn" data-filter="ai-ml">AI & Machine Learning</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-container">
+                    <!-- Project 1 -->
+                    <div class="project-card glass" data-category="ai-ml" id="project-card-1">
+                        <div class="project-img-container">
+                            <div class="project-glow"></div>
+                            <!-- Styled vector/gradient visual instead of generic screenshot -->
+                            <div class="project-placeholder-visual ai-visual">
+                                <i class="fa-solid fa-diagram-project"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">AI / Machine Learning</span>
+                            <h3>Supervised Learning Predictor</h3>
+                            <p>A regression and classification pipeline using Scikit-Learn, Pandas, and NumPy. Features a dynamic frontend dashboard to visualize modeling results.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Scikit-learn</span>
+                                <span>Pandas</span>
+                                <span>Flask</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Abhinavti12" target="_blank" rel="noopener" class="project-link" aria-label="GitHub Repo">
+                                    <i class="fa-brands fa-github"></i> Source Code
+                                </a>
+                                <button class="btn-detail" onclick="openProjectModal(1)">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass" data-category="development" id="project-card-2">
+                        <div class="project-img-container">
+                            <div class="project-glow"></div>
+                            <div class="project-placeholder-visual dev-visual">
+                                <i class="fa-solid fa-binary"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Software Development</span>
+                            <h3>Data Structures Visualizer</h3>
+                            <p>An interactive, graphical visualizer for Trees, Graphs, Sorting algorithms, and search paradigms. Designed to aid learners in understanding core DS concepts.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Tkinter</span>
+                                <span>Algorithms</span>
+                                <span>Data Structures</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Abhinavti12" target="_blank" rel="noopener" class="project-link" aria-label="GitHub Repo">
+                                    <i class="fa-brands fa-github"></i> Source Code
+                                </a>
+                                <button class="btn-detail" onclick="openProjectModal(2)">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass" data-category="ai-ml" id="project-card-3">
+                        <div class="project-img-container">
+                            <div class="project-glow"></div>
+                            <div class="project-placeholder-visual text-visual">
+                                <i class="fa-solid fa-font"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">AI / NLP</span>
+                            <h3>Text Classification App</h3>
+                            <p>A lightweight NLP app that accepts text inputs, cleans and vectorizes them, and predicts the underlying category using a pre-trained Naive Bayes classifier.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>NLTK</span>
+                                <span>NumPy</span>
+                                <span>Streamlit</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Abhinavti12" target="_blank" rel="noopener" class="project-link" aria-label="GitHub Repo">
+                                    <i class="fa-brands fa-github"></i> Source Code
+                                </a>
+                                <button class="btn-detail" onclick="openProjectModal(3)">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurricular Activities Section -->
+        <section id="extracurriculars" class="extra-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">04. Activities</span>
+                    <h2 class="section-title">Beyond Academics</h2>
+                    <div class="title-bar mx-auto"></div>
+                </div>
+
+                <div class="extra-grid">
+                    <!-- Activity 1 -->
+                    <div class="extra-card glass" id="extra-card-1">
+                        <div class="extra-header">
+                            <div class="extra-icon">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+                            <h3>Hackathons & Tech Events</h3>
+                        </div>
+                        <p class="extra-desc">
+                            Actively participated in competitive hackathons and coding tournaments. Building rapid prototypes and collaborating with teams under high-pressure, time-constrained environments helped develop robust engineering skills.
+                        </p>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="extra-card glass" id="extra-card-2">
+                        <div class="extra-header">
+                            <div class="extra-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h3>College Quizzing</h3>
+                        </div>
+                        <p class="extra-desc">
+                            Participated in various college-level quiz competitions, testing rapid general knowledge, science, and computer technology facts. Developing quick critical thinking and broad analytical awareness.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05. Connection</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-bar"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel glass">
+                        <h3>Let's Collaborate!</h3>
+                        <p class="contact-intro">
+                            Whether you're looking to discuss AI/ML datasets, collaborative web development, or just want to chat about tech—feel free to drop a message or reach out on my socials.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span>Email Me</span>
+                                    <a href="mailto:abhinavtiwary2007@gmail.com">abhinavtiwary2007@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <span>Based In</span>
+                                    <p>Kolkata, West Bengal, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-links">
+                            <a href="https://github.com/Abhinavti12" target="_blank" rel="noopener" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/abhinav-tiwary-7ab688338" target="_blank" rel="noopener" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel glass">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                                <span class="error-msg" id="name-error">Please enter your name.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Hi Abhinav, let's connect..." required></textarea>
+                                <span class="error-msg" id="message-error">Please enter your message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" id="btn-submit">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <div class="success-alert" id="success-alert">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <h4>Message Sent!</h4>
+                                <p>Thank you for reaching out. I'll get back to you soon.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; <span id="year"></span> Abhinav Tiwary. All rights reserved.</p>
+            <p class="designed-by">Designed with <i class="fa-solid fa-heart animate-pulse"></i> & code.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal (Glassmorphic Detail Popup) -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+        <div class="modal-card glass">
+            <button class="modal-close" id="modal-close" aria-label="Close details">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-body" id="modal-body-content">
+                <!-- Injected dynamically via app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
