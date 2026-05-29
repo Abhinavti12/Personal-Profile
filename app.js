@@ -29,20 +29,6 @@ const projectDetails = {
         ],
         github: "https://github.com/Abhinavti12",
         live: "#"
-    },
-    3: {
-        category: "AI",
-        title: "Personal Profile",
-        tags: ["Python", "CSS", "HTML", "Javascript"],
-        description: "personal profile website generation and implementation using AI.",
-        features: [
-            "Responsive design for desktop, tablet, and mobile devices.",
-            "Modern and clean user interface.",
-            "Dedicated sections for About Me, Skills, Projects, Education, and Contact.",
-            "Interactive project showcase with live project links."
-        ],
-        github: "https://github.com/Abhinavti12",
-        live: "#"
     }
 };
 
