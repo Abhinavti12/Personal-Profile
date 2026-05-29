@@ -31,7 +31,7 @@ const projectDetails = {
         live: "#"
     },
     3: {
-        category: "AI / NLP",
+        category: "AI",
         title: "Personal Profile",
         tags: ["Python", "CSS", "HTML", "Javascript"],
         description: "personal profile website generation and implementation using AI.",
