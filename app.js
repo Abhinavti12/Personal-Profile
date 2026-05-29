@@ -32,14 +32,14 @@ const projectDetails = {
     },
     3: {
         category: "AI / NLP",
-        title: "Text Classification App",
-        tags: ["Python", "Streamlit", "NumPy", "NLTK", "Supervised Learning"],
-        description: "A lightweight Natural Language Processing application that cleans, tokenizes, and classifies user-provided text inputs into categories like Technology, Finance, Sports, or Entertainment.",
+        title: "Personal Profile",
+        tags: ["Python", "CSS", "HTML", "Javascript"],
+        description: "personal profile website generation and implementation using AI.",
         features: [
-            "Text Cleaning Pipeline: Removes punctuation, filters stop-words, and performs lemmatization using NLTK.",
-            "Feature Engineering: Converts raw text to vector formats using TF-IDF matrices.",
-            "Model: Powered by a Multinomial Naive Bayes classifier trained on a curated corpus.",
-            "Interactive GUI: Built on Streamlit to provide real-time classification and confidence probability scores."
+            "Responsive design for desktop, tablet, and mobile devices.",
+            "Modern and clean user interface.",
+            "Dedicated sections for About Me, Skills, Projects, Education, and Contact.",
+            "Interactive project showcase with live project links."
         ],
         github: "https://github.com/Abhinavti12",
         live: "#"
