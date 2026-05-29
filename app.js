@@ -3,6 +3,20 @@
 // Project Data for Modal Injections
 const projectDetails = {
     1: {
+        category: "Software Development",
+        title: "Smart Timetable Generator",
+        tags: ["HTML5", "CSS3", "JavaScript (ES6)", "JSON"],
+        description: "An interactive, client-side scheduling web application that generates optimized, conflict-free university and school timetables with intuitive drag-and-drop capabilities and real-time conflict validation.",
+        features: [
+            "Dynamic Matrix Layout: Generates customizable scheduling matrix structures supporting class times, teacher slots, and subject limits.",
+            "Real-Time Validation: Alerts users instantly when resource conflicts occur, such as overlapping teacher slots or double-booked rooms.",
+            "Interactive Drag-and-Drop: Intuitive visual workspace allows easy schedule reorganization.",
+            "Data Persistence & Export: Enables importing/exporting datasets as JSON objects, as well as printing optimized timetables to PDF."
+        ],
+        github: "https://github.com/Abhinavti12/Smart-timetable-generator",
+        live: "https://abhinavti12.github.io/Smart-timetable-generator/"
+    },
+    2: {
         category: "AI / Machine Learning",
         title: "Supervised Learning Predictor",
         tags: ["Python", "Scikit-learn", "Pandas", "NumPy", "Flask", "Chart.js"],
@@ -12,20 +26,6 @@ const projectDetails = {
             "Multiple Algorithms: Supports Linear Regression, Logistic Regression, Decision Trees, and Random Forests.",
             "Interactive Dashboard: Renders model coefficients, confusion matrices, and ROC curves using Chart.js.",
             "Flask API: Exposes a lightweight endpoint to query predictions from the saved joblib models."
-        ],
-        github: "https://github.com/Abhinavti12",
-        live: "#"
-    },
-    2: {
-        category: "Software Development",
-        title: "Data Structures Visualizer",
-        tags: ["Python", "Tkinter", "Algorithms", "Data Structures"],
-        description: "An educational desktop application designed to bring abstract computer science concepts to life. It visualizes the step-by-step operations of common data structures and sorting/searching algorithms.",
-        features: [
-            "Algorithm Coverage: Bubble Sort, Quick Sort, Binary Search Tree (BST) operations, Graph BFS/DFS.",
-            "Execution Control: Play, pause, step-forward, and adjust execution speed in real-time.",
-            "Interactive UI: Users can dynamically add nodes, draw connections, and supply their own custom arrays.",
-            "Visual Render Loop: Custom canvas redraw loops implementing OOP paradigms and step animations in Python."
         ],
         github: "https://github.com/Abhinavti12",
         live: "#"
